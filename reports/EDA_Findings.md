@@ -1,0 +1,12 @@
+# Day 3 — Exploratory Data Analysis (EDA) Key Findings
+
+1. **Consistent Industry AUM Expansion:** Mutual fund industry AUM grew steadily across all 10 major AMCs between 2022 and 2025, with SBI Mutual Fund remaining the largest fund house (reaching Rs. 12.50 lakh crore in Dec 2025), followed by ICICI Prudential MF and HDFC Mutual Fund.
+2. **Record SIP Inflow Momentum:** Monthly SIP inflows showed strong upward compounding from 2022 through 2025, crossing Rs. 31,002 crore in December 2025 with active SIP accounts expanding to 9.35 crore.
+3. **Broad-Based Folio Adoption:** Total mutual fund folios nearly doubled from 13.26 crore in Jan 2022 to 26.12 crore in Dec 2025, driven primarily by retail participation in Equity schemes.
+4. **NAV Growth & Market Cycles:** Normalized NAV trends (base 100) across all 40 schemes reflect steady post-2022 recovery, the strong 2023 equity rally, and periodic 2024–2025 market pullbacks, with Debt schemes maintaining low volatility.
+5. **Category Inflow Rotation:** Category-wise net inflow heatmaps highlight sustained investor appetite for Large Cap, Mid Cap, Small Cap, and Flexi Cap funds throughout FY 2024–25.
+6. **SIP Dominance in Investor Transactions:** Across 32,778 transactions, SIP accounts for the majority of transaction volume (19,716 transactions; ~60.2%), ahead of Lumpsum (8,095) and Redemptions (4,967).
+7. **High KYC Compliance Rate:** 30,146 out of 32,778 transactions (~92.0%) are KYC-verified, while 2,632 (~8.0%) remain pending.
+8. **Demographic & Geographic Spread:** Investor transactions span 12 Indian states and all age brackets, with clear differentiation between T30 (Top 30 cities) and B30 (Beyond Top 30) participation in both transaction counts and ticket sizes.
+9. **Return Correlation & Diversification:** Pairwise daily return correlations among top equity schemes are strongly positive within similar market-cap categories, while Debt/Liquid funds provide low-correlation diversification.
+10. **Cost & Risk-Return Dispersion:** Direct plans consistently carry lower expense ratios than Regular plans across categories, and higher 3-year CAGR schemes generally exhibit higher annualized volatility (standard deviation).
